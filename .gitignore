@@ -1,0 +1,6 @@
+// 模块包
+node_modules/
+
+// 图片
+*.png
+*.jpg
